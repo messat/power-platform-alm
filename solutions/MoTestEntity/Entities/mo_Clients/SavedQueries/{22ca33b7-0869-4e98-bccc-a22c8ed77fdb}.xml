@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{22ca33b7-0869-4e98-bccc-a22c8ed77fdb}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="mo_clientname" select="1" icon="1" preview="1">
+        <row name="result" id="mo_clientsid">
+          <cell name="mo_clientname" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="mo_clients">
+          <attribute name="mo_clientsid" />
+          <attribute name="mo_clientname" />
+          <attribute name="createdon" />
+          <order attribute="mo_clientname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Clients" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

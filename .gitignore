@@ -1,0 +1,17 @@
+# Editor and IDE files
+.vs/
+.vscode/
+.claude/
+.codex/
+*.suo
+*.wsuo
+DocumentLayout.json
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# SolutionPackager, installed by scripts/Install-CoreTools.ps1
+tools/

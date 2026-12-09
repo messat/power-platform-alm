@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_cr91b_apple" />
+  <EntityRelationship Name="lk_cr91b_apple_createdby" />
+  <EntityRelationship Name="lk_cr91b_apple_modifiedby" />
+  <EntityRelationship Name="owner_cr91b_apple" />
+  <EntityRelationship Name="team_cr91b_apple" />
+  <EntityRelationship Name="TransactionCurrency_cr91b_Apple" />
+  <EntityRelationship Name="user_cr91b_apple" />
+</EntityRelationships>

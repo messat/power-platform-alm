@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{88a82d9e-b00e-4684-9419-aef0333876c8}</savedqueryid>
+    <layoutxml>
+      <grid name="mo_worldcups" jump="mo_worldcup" select="1" icon="1" preview="1">
+        <row name="mo_worldcup" id="mo_worldcupid">
+          <cell name="mo_worldcup" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>2</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="mo_worldcup">
+          <attribute name="mo_worldcupid" />
+          <attribute name="mo_worldcup" />
+          <attribute name="createdon" />
+          <order attribute="mo_worldcup" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="World Cup Associated View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
