@@ -1,6 +1,6 @@
 # Power Platform ALM
 
-This is the source-control backend for **Dynamics Workbench**, a Blazor app for moving Power Platform solutions between Dataverse environments and source control.
+This is the source-control backend for **[Dynamics Workbench](https://github.com/messat/dynamics-workbench)**, a Blazor app for moving Power Platform solutions between Dataverse environments and source control.
 
 The repo holds two things:
 
@@ -144,13 +144,13 @@ You can also use `az devops login` or set the `AZURE_DEVOPS_EXT_PAT` environment
 
 ### 4. Point Dynamics Workbench at this repo
 
-In Dynamics Workbench, set `AlmAutomation:RepositoryRoot` in `appsettings.Development.json` to the full path of your clone:
+From your [Dynamics Workbench](https://github.com/messat/dynamics-workbench) clone, store the full path of this repo with user-secrets:
 
-```json
-"AlmAutomation": {
-  "RepositoryRoot": "C:\\path\\to\\power-platform-alm"
-}
+```powershell
+dotnet user-secrets set "AlmAutomation:RepositoryRoot" "C:\path\to\power-platform-alm" --project .\src\Dynamics365Workbench\Dynamics365Workbench.csproj
 ```
+
+The other Workbench settings are covered in its [Setup](https://github.com/messat/dynamics-workbench#setup) section.
 
 `UnpackScriptPath` and `PackScriptPath` already default to `scripts\Unpack-And-Push.ps1` and `scripts\Pack-Solution.ps1`, relative to that root.
 
